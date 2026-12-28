@@ -14,8 +14,11 @@ Prototip interactiv Figma
 Ecrane incluse
 
 1. Hello Page — ecranul de deschidere a aplicației
+
 2. Lista elevilor și căutare — lista elevilor cu căutare după nume sau IDNP și filtrare după grupă
-3. Adăugare/editare elev — fereastră modală pentru adăugarea și editarea datelor elevului
+   
+4. Adăugare/editare elev — fereastră modală pentru adăugarea și editarea datelor elevului
+   
 4. Vizualizare a situației școlare — situația școlară detaliată pe discipline, note curente și absențe.
 
 Rolurile utilizatorilor
@@ -32,19 +35,28 @@ Director:	Consultă situația școlară și rapoartele de reușită și frecven�
 Cerințe funcționale
 
 • Aplicația permite căutarea elevilor după nume, prenume sau IDNP și filtrarea listei după grupă
+
 • Aplicația permite adăugarea unui elev nou prin fereastra modală dedicată
+
 • Aplicația permite editarea datelor unui elev existent
+
 • Aplicația afișează situația școlară a elevului selectat (note curente pe scala 1–10 și absențe), filtrată după an școlar și semestru
+
 • Aplicația permite exportul situației școlare în format PDF
 
 Cerințe non-funcționale
 
 • Interfața respectă principiile de ergonomie, accesibilitate și coerență vizuală
+
 • Căutarea, filtrarea, deschiderea ferestrei modale și navigarea între ecrane răspund rapid, fără blocaje perceptibile
+
 • Datele personale ale elevilor și părinților sunt protejate prin acces autorizat, iar închiderea ferestrei modale fără salvare nu modifică datele existente
+
 
 Structura repository-ului
 
 • README.md — descrierea proiectului, rolurile utilizatorilor, cerințele și linkul către prototipul Figma
+
 • docs/specificatii-tehnice-si-functionale.pdf — documentul de specificații tehnice și funcționale
+
 • figma/prototip-evidenta-elevi.pdf — prototipul interactiv exportat în format PDF
