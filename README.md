@@ -1,8 +1,6 @@
 # Evidenta-Elevilor-Desktop
 Evidența elevilor și a reușitei școlare
 
-Evidența elevilor și a reușitei școlare
-
 Aplicație desktop destinată secretariatului unei instituții de învățământ pentru gestionarea centralizată a fișelor elevilor, a notelor pe scala 1–10, a absențelor și a situației școlare pe semestre
 
 Prototip interactiv Figma
@@ -30,17 +28,17 @@ Rolurile utilizatorilor
 
 Cerințe funcționale
 
-• Aplicația permite căutarea elevilor după nume, prenume sau cod matricol și filtrarea listei după clasă și statut.
-• Aplicația permite adăugarea unui elev nou prin fereastra modală dedicată.
-• Aplicația permite editarea datelor unui elev existent, cu validarea câmpurilor obligatorii înainte de salvare.
-• Aplicația afișează situația școlară a elevului selectat (note curente, teze, medii pe scala 1–10 și absențe), filtrată după an școlar și semestru.
-• Aplicația permite exportul situației școlare în format PDF.
+• Aplicația permite căutarea elevilor după nume, prenume sau IDNP și filtrarea listei după grupă
+• Aplicația permite adăugarea unui elev nou prin fereastra modală dedicată
+• Aplicația permite editarea datelor unui elev existent
+• Aplicația afișează situația școlară a elevului selectat (note curente pe scala 1–10 și absențe), filtrată după an școlar și semestru
+• Aplicația permite exportul situației școlare în format PDF
 
 Cerințe non-funcționale
 
-• Interfața respectă principiile de ergonomie, accesibilitate și coerență vizuală (contrast ridicat, aliniere pe grilă, ierarhie clară și ținte de click de cel puțin 40 px).
-• Căutarea, filtrarea, deschiderea ferestrei modale și navigarea între ecrane răspund rapid, fără blocaje perceptibile.
-• Datele personale ale elevilor și părinților sunt protejate prin acces autorizat, iar închiderea ferestrei modale fără salvare nu modifică datele existente.
+• Interfața respectă principiile de ergonomie, accesibilitate și coerență vizuală
+• Căutarea, filtrarea, deschiderea ferestrei modale și navigarea între ecrane răspund rapid, fără blocaje perceptibile
+• Datele personale ale elevilor și părinților sunt protejate prin acces autorizat, iar închiderea ferestrei modale fără salvare nu modifică datele existente
 
 Structura repository-ului
 
