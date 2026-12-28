@@ -26,7 +26,7 @@ Secretar școlar	Caută și filtrează elevi, adaugă și editează fișele pers
 Administrator de sistem	Gestionează conturile autorizate, drepturile de acces și copiile de siguranță ale bazei de date.
 Director / Conducere	Consultă situația școlară și rapoartele de reușită și frecvență la nivel de clasă sau instituție.
 
-Rolurile utilizatorilorExportă în Foi de calcul
+Rolurile utilizatorilor
 
 Cerințe funcționale
 
