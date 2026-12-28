@@ -6,7 +6,9 @@ Aplicație desktop destinată secretariatului unei instituții de învățămân
 Prototip interactiv Figma
 
 • Prototip interactiv (Figma): Deschide prototipul Evidența elevilor și a reușitei școlare (https://www.figma.com/design/4n2BKKRZys7wdnO5CmdofQ/Eduno?node-id=4-27&t=yGiCLqIf9JKqYsWw-0)
+
 • Export PDF: figma/prototip-evidenta-elevi.pdf
+
 • Specificații tehnice și funcționale: docs/specificatii-tehnice-si-functionale.pdf
 
 Ecrane incluse
