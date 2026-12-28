@@ -18,13 +18,11 @@ Ecrane incluse
 
 Rolurile utilizatorilor
 
+Rol	Responsabilități și permisiuni:
+Secretar școlar:	Caută și filtrează elevi, adaugă și editează fișele personale, verifică situația școlară și exportă fișele în format PDF.
+Administrator de sistem: Gestionează conturile autorizate, drepturile de acces și copiile de siguranță ale bazei de date.
+Director:	Consultă situația școlară și rapoartele de reușită și frecvență la nivel de clasă sau instituție.
 
-Rol	Responsabilități și permisiuni
-Secretar școlar	Caută și filtrează elevi, adaugă și editează fișele personale, verifică situația școlară și exportă fișele în format PDF.
-Administrator de sistem	Gestionează conturile autorizate, drepturile de acces și copiile de siguranță ale bazei de date.
-Director / Conducere	Consultă situația școlară și rapoartele de reușită și frecvență la nivel de clasă sau instituție.
-
-Rolurile utilizatorilor
 
 Cerințe funcționale
 
